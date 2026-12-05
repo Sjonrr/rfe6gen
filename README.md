@@ -1,2 +1,2 @@
 # rfe6gen
-pyhton library for RF Explorer
+Python library voor de RF Explorer RFE6GEN
